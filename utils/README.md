@@ -13,6 +13,7 @@ A real-time Air Hockey game controlled using hand tracking with OpenCV and Media
 ## 🛠️ Tech Stack
 
 - Python
+
 - OpenCV
 - MediaPipe
 - NumPy
